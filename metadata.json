@@ -1,0 +1,6 @@
+{
+  "name": "NEURO Code",
+  "description": "Autonomous AI software engineering platform by HS AI Solutions that researches, plans, builds, executes, tests, and delivers complete software products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
